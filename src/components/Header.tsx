@@ -14,6 +14,12 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#e7dfce] bg-[#fffdf8]">
+      <div
+        className="flex items-center justify-center bg-[#0e3b21] px-4 text-center text-[11px] font-semibold tracking-wide text-[#f5c542]"
+        style={{ height: 26 }}
+      >
+        Developed &amp; Designed by Talha Waleed
+      </div>
       <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
         <Link href="/" className="flex shrink-0 items-center gap-2">
           <span

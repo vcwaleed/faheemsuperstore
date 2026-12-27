@@ -10,7 +10,6 @@ export default function CartPage() {
   const setQty = useCart((s) => s.setQty);
   const remove = useCart((s) => s.remove);
   const subtotal = cartSubtotal(items);
-  const delivery = subtotal === 0 || subtotal >= 2000 ? 0 : 150;
 
   if (items.length === 0) {
     return (
@@ -37,9 +36,7 @@ export default function CartPage() {
     <div className="pb-4 pt-5">
       <h1 className="font-serif text-[26px] font-bold text-[#292524]">Your Cart</h1>
       <p className="mt-1 text-[13px] text-[#78716c]">
-        {delivery === 0
-          ? "Your delivery is free."
-          : `Add ${formatRs(2000 - subtotal)} more for free delivery.`}
+        Free delivery under 1 km · Rs. 10 at 1 km or more. Terms and conditions apply.
       </p>
 
       <div className="mt-5 grid items-start gap-5 lg:grid-cols-[1fr_340px]">
@@ -105,18 +102,16 @@ export default function CartPage() {
             </div>
             <div className="flex justify-between">
               <dt className="text-[#57534e]">Delivery</dt>
-              <dd className="font-semibold">
-                {delivery === 0 ? "Free" : formatRs(delivery)}
-              </dd>
+              <dd className="font-semibold">Calculated at checkout</dd>
             </div>
             <div className="flex justify-between border-t border-[#efe8d8] pt-3 text-[16px]">
-              <dt className="font-bold">Total</dt>
-              <dd className="font-bold text-[#14532d]">{formatRs(subtotal + delivery)}</dd>
+              <dt className="font-bold">Total so far</dt>
+              <dd className="font-bold text-[#14532d]">{formatRs(subtotal)}</dd>
             </div>
           </dl>
           <p className="mt-3 text-[12px] leading-relaxed text-[#78716c]">
-            Delivery Rs. 150 in the area, free on orders over Rs. 2,000.
-            Pay cash when your order arrives.
+            Free delivery under 1 km, Rs. 10 at 1 km or more — confirmed at
+            checkout. Terms and conditions apply. Pay cash when your order arrives.
           </p>
           <Link
             href="/checkout"

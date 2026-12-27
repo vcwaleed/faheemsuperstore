@@ -2,7 +2,7 @@
    Safety rule: NEVER cache HTML, navigations, or build assets (/_next/).
    Only images, the manifest, and the offline page are cached, so a fresh
    deploy can never be paired with stale pages or styles. */
-const CACHE = "faheem-super-store-v0.1.0-2";
+const CACHE = "faheem-super-store-v0.2.0-1";
 const PRECACHE = ["/offline", "/manifest.webmanifest", "/icons/icon.svg"];
 
 self.addEventListener("install", (event) => {

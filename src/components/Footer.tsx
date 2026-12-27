@@ -31,7 +31,7 @@ export default function Footer() {
           <p className="text-[13px] font-bold uppercase tracking-wider text-[#f5c542]">Good to know</p>
           <ul className="mt-3 space-y-2 text-[14px] text-[#cbd5c0]">
             <li>Cash on Delivery available</li>
-            <li>Free delivery on orders over Rs. 2,000</li>
+            <li>Free delivery under 1 km, Rs. 10 at 1 km or more. Terms and conditions apply.</li>
             <li>Same-day delivery in the area</li>
             <li>
               <Link href="/cart" className="text-[#e7e5e4] hover:text-white">Your cart</Link>
@@ -40,9 +40,12 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-[#1c5233]">
-        <p className="mx-auto max-w-6xl px-4 py-4 text-[12px] text-[#a7b8a0]">
-          Faheem Super Store · v0.1.0
-        </p>
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-1 px-4 py-4 text-[12px] text-[#a7b8a0]">
+          <p>Faheem Super Store · v0.2.0</p>
+          <p className="font-semibold text-[#cbd5c0]">
+            Developed &amp; Designed by Talha Waleed
+          </p>
+        </div>
       </div>
     </footer>
   );

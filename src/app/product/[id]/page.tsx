@@ -124,7 +124,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
             </Link>
           )}
           <p className="mt-4 text-[13px] text-[#78716c]">
-            Cash on Delivery · Free delivery on orders over Rs. 2,000
+            Cash on Delivery · Free delivery under 1 km, Rs. 10 at 1 km or more. Terms and conditions apply.
           </p>
         </div>
       </div>

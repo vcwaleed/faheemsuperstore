@@ -16,7 +16,7 @@ export default function HomePage() {
       >
         <div className="flex flex-1 flex-col justify-center gap-2 p-5 sm:p-7">
           <span className="w-fit rounded-md bg-[#e8a317] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#292524]">
-            Free delivery over Rs. 2,000
+            Free delivery under 1 km
           </span>
           <h1 className="font-serif text-[24px] font-bold leading-tight text-white sm:text-[32px]">
             Everything your home needs,
@@ -33,6 +33,9 @@ export default function HomePage() {
           >
             Shop now <ArrowRight size={15} />
           </Link>
+          <p className="text-[10px] font-medium text-[#cbd5c0]">
+            Rs. 10 delivery at 1 km or more. Terms and conditions apply.
+          </p>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -131,7 +134,7 @@ export default function HomePage() {
           <Truck size={22} className="mt-0.5 shrink-0 text-[#14532d]" />
           <div>
             <p className="text-[14px] font-bold">Same-Day Delivery</p>
-            <p className="text-[13px] text-[#78716c]">Order before 8pm, get it today.</p>
+            <p className="text-[13px] text-[#78716c]">Free under 1 km, Rs. 10 at 1 km or more. Terms and conditions apply.</p>
           </div>
         </div>
         <div className="flex items-start gap-3">

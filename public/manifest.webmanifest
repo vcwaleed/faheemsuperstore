@@ -1,0 +1,24 @@
+{
+  "background_color": "#faf6ee",
+  "description": "Roz ki zaroorat, ek hi jagah — cleaning, grocery, oil, tea and kids' snacks.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "/icons/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "any",
+      "src": "/icons/icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "name": "Faheem Super Store",
+  "scope": "/",
+  "short_name": "Faheem Store",
+  "start_url": "/",
+  "theme_color": "#14532d"
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#14532d"/>
+  <!-- shop awning -->
+  <path d="M116 196 L148 116 H364 L396 196 Z" fill="#e8a317"/>
+  <path d="M178 116 L196 196 H238 L232 116 Z" fill="#faf6ee"/>
+  <path d="M280 116 L274 196 H316 L334 116 Z" fill="#faf6ee"/>
+  <path d="M116 196 a35 35 0 0 0 70 0 a35 35 0 0 0 70 0 a35 35 0 0 0 70 0 a35 35 0 0 0 70 0 Z" fill="#e8a317"/>
+  <!-- shop body -->
+  <rect x="140" y="232" width="232" height="164" rx="10" fill="#faf6ee"/>
+  <rect x="228" y="288" width="56" height="108" rx="6" fill="#14532d"/>
+  <rect x="164" y="272" width="40" height="56" rx="6" fill="#e8a317"/>
+  <rect x="308" y="272" width="40" height="56" rx="6" fill="#e8a317"/>
+</svg>

@@ -41,7 +41,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-[#1c5233]">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-1 px-4 py-4 text-[12px] text-[#a7b8a0]">
-          <p>Faheem Super Store · v0.3.0</p>
+          <p>Faheem Super Store · v0.4.0</p>
           <p className="font-semibold text-[#cbd5c0]">
             Developed &amp; Designed by Talha Waleed
           </p>

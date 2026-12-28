@@ -1,8 +1,25 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Banknote, Clock3, Truck } from "lucide-react";
 import CategoryCapsules from "@/components/CategoryCapsules";
+import JsonLd from "@/components/JsonLd";
 import ProductCard from "@/components/ProductCard";
 import { categories, products } from "@/data/products";
+import { SITE_DESCRIPTION, itemListJsonLd, pageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = pageMetadata({
+  title: "Faheem Super Store — Kiryana, Biscuits, Nimko, Tea & Grocery",
+  absoluteTitle: true,
+  description: SITE_DESCRIPTION,
+  path: "/",
+  keywords: [
+    "grocery home delivery Pakistan",
+    "biscuit packet 50 rupees",
+    "nimko packet price",
+    "chai patti price Pakistan",
+    "cola 345ml price",
+  ],
+});
 
 export default function HomePage() {
   const essentials = products.filter((p) => p.essential).slice(0, 4);
@@ -10,6 +27,7 @@ export default function HomePage() {
 
   return (
     <div className="pb-4">
+      <JsonLd data={itemListJsonLd(popular, "Popular items at Faheem Super Store")} />
       {/* Small banner */}
       <section
         className="mt-4 flex h-[176px] overflow-hidden rounded-2xl bg-[#14532d] sm:h-[208px]"
@@ -84,7 +102,7 @@ export default function HomePage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={c.image}
-                alt={c.name}
+                alt={`${c.name} at Faheem Super Store`}
                 width={400}
                 height={300}
                 loading="lazy"

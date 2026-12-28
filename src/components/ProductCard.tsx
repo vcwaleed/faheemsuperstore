@@ -21,7 +21,7 @@ export default function ProductCard({ product }: { product: Product }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={product.image}
-          alt={product.name}
+          alt={`${product.name} (${product.pack})`}
           width={600}
           height={450}
           loading="lazy"

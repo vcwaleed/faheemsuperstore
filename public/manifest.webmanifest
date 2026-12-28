@@ -1,6 +1,6 @@
 {
   "background_color": "#faf6ee",
-  "description": "Roz ki zaroorat, ek hi jagah — cleaning, grocery, oil, tea and kids' snacks.",
+  "description": "Faheem Super Store \u2014 biscuits, nimko, tea, cola, grocery and home basics from Rs. 30 to Rs. 150. Free delivery under 1 km, Cash on Delivery, order on WhatsApp.",
   "display": "standalone",
   "icons": [
     {
@@ -20,5 +20,11 @@
   "scope": "/",
   "short_name": "Faheem Store",
   "start_url": "/",
-  "theme_color": "#14532d"
+  "theme_color": "#14532d",
+  "lang": "en-PK",
+  "dir": "ltr",
+  "categories": [
+    "shopping",
+    "food"
+  ]
 }

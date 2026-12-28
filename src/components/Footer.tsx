@@ -8,8 +8,8 @@ export default function Footer() {
         <div>
           <p className="font-serif text-[20px] font-bold text-white">Faheem Super Store</p>
           <p className="mt-2 max-w-xs text-[13px] leading-relaxed text-[#cbd5c0]">
-            Your neighbourhood utility store — cleaning, grocery, oil, tea and
-            kids&apos; snacks, at honest prices.
+            Your neighbourhood utility store — biscuits, nimko, tea, cola,
+            grocery and home basics, Rs. 30 to Rs. 150.
           </p>
           <p className="mt-3 text-[13px] font-semibold text-[#f5c542]">
             Open daily · 8am – 11pm
@@ -41,7 +41,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-[#1c5233]">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-1 px-4 py-4 text-[12px] text-[#a7b8a0]">
-          <p>Faheem Super Store · v0.2.0</p>
+          <p>Faheem Super Store · v0.3.0</p>
           <p className="font-semibold text-[#cbd5c0]">
             Developed &amp; Designed by Talha Waleed
           </p>

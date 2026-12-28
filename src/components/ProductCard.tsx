@@ -45,7 +45,7 @@ export default function ProductCard({ product }: { product: Product }) {
                 {formatRs(product.oldPrice)}
               </p>
             )}
-            <p className="text-[15px] font-bold leading-tight text-[#14532d]">
+            <p className="whitespace-nowrap text-[15px] font-bold leading-tight text-[#14532d]">
               {formatRs(product.price)}
             </p>
           </div>

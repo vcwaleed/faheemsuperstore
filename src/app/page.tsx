@@ -24,7 +24,7 @@ export default function HomePage() {
             from one store.
           </h1>
           <p className="hidden text-[14px] text-[#cbd5c0] sm:block">
-            Cleaning, grocery, oil, tea and kids&apos; items — at honest prices.
+            Biscuits, nimko, tea, cola and home basics — Rs. 30 to Rs. 150.
           </p>
           <Link
             href="/shop"

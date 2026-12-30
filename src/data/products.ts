@@ -26,58 +26,71 @@ export type Product = {
 const img = (id: string) =>
   `https://images.unsplash.com/photo-${id}?q=80&w=800&auto=format&fit=crop`;
 
+// Small-store catalog: every item is between Rs. 30 and Rs. 150.
+// Every biscuit packet is Rs. 50.
 export const categories: Category[] = [
+  { slug: "biscuits-nimko", name: "Biscuits & Nimko", image: img("1590080874088-eec64895b423"), note: "Every biscuit packet Rs. 50" },
+  { slug: "tea-drinks", name: "Tea & Drinks", image: img("1544787219-7f47ccb76574"), note: "Chai patti, cola & cold drinks" },
+  { slug: "food-grocery", name: "Food & Grocery", image: img("1542838132-92c53300491e"), note: "Daily food, small packs" },
   { slug: "cleaning", name: "Cleaning", image: img("1563453392212-326f5e854473"), note: "Dishwash, detergent & floor care" },
-  { slug: "food-grocery", name: "Food & Grocery", image: img("1542838132-92c53300491e"), note: "Atta, rice, daal & daily food" },
-  { slug: "oil-ghee", name: "Oil & Ghee", image: img("1474979266404-7eaacbcd87c5"), note: "Cooking oil and desi ghee" },
-  { slug: "tea-biscuits", name: "Tea & Biscuits", image: img("1544787219-7f47ccb76574"), note: "Chai time, sorted" },
-  { slug: "kids-snacks", name: "Kids Snacks", image: img("1566478989037-eec170784d0b"), note: "Juice, chips & small treats" },
   { slug: "household", name: "Household", image: img("1600857544200-b2f666a9a2ec"), note: "Soap, shampoo & home basics" },
+  { slug: "kids-snacks", name: "Kids Snacks", image: img("1566478989037-eec170784d0b"), note: "Juice, chips & small treats" },
 ];
 
 export const categoryName = (slug: string) =>
   categories.find((c) => c.slug === slug)?.name ?? "Shop";
 
 export const products: Product[] = [
-  // Cleaning
-  { id: "dishwash-liquid", name: "Dishwash Liquid Lemon", category: "cleaning", pack: "500ml", price: 340, oldPrice: 390, image: img("1528740561666-dc2479dc08ab"), blurb: "Cuts grease fast, gentle on hands. A little goes a long way.", packs: [{ label: "250ml", price: 190 }, { label: "500ml", price: 340 }, { label: "1L", price: 620 }], essential: true, popular: true },
-  { id: "washing-powder", name: "Washing Powder", category: "cleaning", pack: "1kg", price: 520, image: img("1582735689369-4fe89db7114c"), blurb: "For everyday family laundry, whites and colours both.", packs: [{ label: "500g", price: 280 }, { label: "1kg", price: 520 }, { label: "2kg", price: 980 }], essential: true },
-  { id: "floor-cleaner", name: "Floor Cleaner Spray", category: "cleaning", pack: "1L", price: 450, oldPrice: 520, image: img("1584813470613-5b1c1cad3d69"), blurb: "For tiles and marble, with a fresh clean smell.", packs: [{ label: "500ml", price: 260 }, { label: "1L", price: 450 }], popular: true },
-  { id: "bleach-liquid", name: "Bleach Liquid", category: "cleaning", pack: "1L", price: 280, image: img("1583947215259-38e31be8751f"), blurb: "Strong bleach for bathroom and kitchen cleaning.", packs: [{ label: "500ml", price: 160 }, { label: "1L", price: 280 }] },
-  { id: "surface-cleaner", name: "Multi-Surface Cleaner", category: "cleaning", pack: "500ml", price: 390, image: img("1563453392212-326f5e854473"), blurb: "Counter, table and stove top — one spray, all clean.", packs: [{ label: "500ml", price: 390 }, { label: "Pack of 2", price: 720 }] },
-
+  // Biscuits & Nimko
+  { id: "chocolate-biscuits", name: "Chocolate Biscuits", category: "biscuits-nimko", pack: "1 packet", price: 50, image: img("1590080874088-eec64895b423"), blurb: "Chocolate biscuits for chai time and kids.", packs: [{ label: "1 packet", price: 50 }], popular: true },
+  { id: "cream-biscuits", name: "Cream Biscuits", category: "biscuits-nimko", pack: "1 packet", price: 50, image: img("1499636136210-6f4ee915583e"), blurb: "Sweet cream biscuits, a family favourite.", packs: [{ label: "1 packet", price: 50 }] },
+  { id: "plain-tea-biscuits", name: "Plain Tea Biscuits", category: "biscuits-nimko", pack: "1 packet", price: 50, image: img("1558961363-fa8fdf82db35"), blurb: "Classic biscuits made for dunking in chai.", packs: [{ label: "1 packet", price: 50 }], essential: true },
+  { id: "sandwich-biscuits", name: "Sandwich Biscuits", category: "biscuits-nimko", pack: "1 packet", price: 50, image: img("1612203985729-70726954388c"), blurb: "Two biscuits with a sweet cream filling.", packs: [{ label: "1 packet", price: 50 }] },
+  { id: "wafer-biscuits", name: "Wafer Biscuits", category: "biscuits-nimko", pack: "1 packet", price: 50, image: img("1571115177098-24ec42ed204d"), blurb: "Light, crispy wafers with cream layers.", packs: [{ label: "1 packet", price: 50 }] },
+  { id: "mix-nimko", name: "Mix Nimko", category: "biscuits-nimko", pack: "50g packet", price: 50, image: img("1567892737950-30c4db37cd89"), blurb: "Crunchy mix nimko for tea time.", packs: [{ label: "50g packet", price: 50 }, { label: "100g packet", price: 100 }], essential: true, popular: true },
+  { id: "spicy-nimko", name: "Spicy Nimko", category: "biscuits-nimko", pack: "100g packet", price: 100, image: img("1508061253366-f7da158b6d46"), blurb: "Spicy, crunchy nimko \u2014 bigger packet for sharing.", packs: [{ label: "100g packet", price: 100 }] },
+  { id: "dal-moong-nimko", name: "Dal Moong Nimko", category: "biscuits-nimko", pack: "45g packet", price: 50, image: img("1515543904379-3d757afe72e4"), blurb: "Chatpata dal moong, small packet, full taste.", packs: [{ label: "45g packet", price: 50 }] },
+  // Tea & Drinks
+  { id: "black-tea", name: "Black Tea (Chai Patti)", category: "tea-drinks", pack: "95g pack", price: 140, image: img("1544787219-7f47ccb76574"), blurb: "Strong chai patti \u2014 morning tea done right.", packs: [{ label: "95g pack", price: 140 }], essential: true, popular: true },
+  { id: "green-tea", name: "Green Tea", category: "tea-drinks", pack: "50g pack", price: 120, image: img("1622480916113-9000ac49b79d"), blurb: "A light green tea after meals.", packs: [{ label: "50g pack", price: 120 }] },
+  { id: "cola-drink", name: "Cola Drink", category: "tea-drinks", pack: "345ml bottle", price: 70, image: img("1581636625402-29b2a704ef13"), blurb: "Chilled cola, single bottle.", packs: [{ label: "345ml bottle", price: 70 }], popular: true },
+  { id: "orange-drink", name: "Orange Drink", category: "tea-drinks", pack: "345ml bottle", price: 70, image: img("1600271886742-f049cd451bba"), blurb: "Sweet orange fizzy drink, chilled.", packs: [{ label: "345ml bottle", price: 70 }] },
+  { id: "lemon-soda", name: "Lemon Soda", category: "tea-drinks", pack: "345ml bottle", price: 70, image: img("1556679343-c7306c1976bc"), blurb: "Fresh lemon soda for hot days.", packs: [{ label: "345ml bottle", price: 70 }] },
+  { id: "mineral-water", name: "Mineral Water", category: "tea-drinks", pack: "500ml bottle", price: 50, image: img("1616118132534-381148898bb4"), blurb: "Clean drinking water, small bottle.", packs: [{ label: "500ml bottle", price: 50 }], essential: true },
+  { id: "milk-pack", name: "Milk Pack", category: "tea-drinks", pack: "250ml pack", price: 100, image: img("1550583724-b2692b85b150"), blurb: "Milk for chai and the kids.", packs: [{ label: "250ml pack", price: 100 }], essential: true },
   // Food & Grocery
-  { id: "atta", name: "Chakki Atta", category: "food-grocery", pack: "10kg", price: 1450, oldPrice: 1550, image: img("1610725664285-7c57e6eeac3f"), blurb: "Soft-roti atta for everyday home cooking.", packs: [{ label: "5kg", price: 760 }, { label: "10kg", price: 1450 }, { label: "20kg", price: 2820 }], essential: true, popular: true },
-  { id: "basmati-rice", name: "Basmati Rice", category: "food-grocery", pack: "5kg", price: 1650, image: img("1586201375761-83865001e31c"), blurb: "Long grains with real aroma — best for biryani and pulao.", packs: [{ label: "1kg", price: 360 }, { label: "5kg", price: 1650 }, { label: "10kg", price: 3180 }], essential: true, popular: true },
-  { id: "mixed-spices", name: "Garam Masala Mix", category: "food-grocery", pack: "200g", price: 320, image: img("1532336414038-cf19250c5757"), blurb: "Home-style masala, freshly ground.", packs: [{ label: "100g", price: 175 }, { label: "200g", price: 320 }] },
-  { id: "white-chana", name: "White Chana", category: "food-grocery", pack: "1kg", price: 380, image: img("1515543904379-3d757afe72e4"), blurb: "Clean chana for cholay, chaat and salan.", packs: [{ label: "500g", price: 205 }, { label: "1kg", price: 380 }], popular: true },
-  { id: "eggs", name: "Farm Eggs", category: "food-grocery", pack: "12 pcs", price: 360, image: img("1506976785307-8732e854ad03"), blurb: "Fresh eggs every day, for breakfast.", packs: [{ label: "6 pcs", price: 190 }, { label: "12 pcs", price: 360 }, { label: "30 pcs tray", price: 860 }], essential: true },
-  { id: "fresh-milk", name: "Fresh Milk", category: "food-grocery", pack: "1L", price: 280, image: img("1550583724-b2692b85b150"), blurb: "Fresh milk for chai and the kids.", packs: [{ label: "500ml", price: 150 }, { label: "1L", price: 280 }] },
-  { id: "bread", name: "Whole Wheat Bread", category: "food-grocery", pack: "Large loaf", price: 180, image: img("1549931319-a545dcf3bc73"), blurb: "Soft slices for sandwiches and toast.", packs: [{ label: "Small loaf", price: 120 }, { label: "Large loaf", price: 180 }] },
-  { id: "tomato-ketchup", name: "Tomato Ketchup", category: "food-grocery", pack: "800g", price: 420, oldPrice: 470, image: img("1592924357228-91a4daadcfea"), blurb: "With fries, pakoray and every kids' plate.", packs: [{ label: "400g", price: 240 }, { label: "800g", price: 420 }] },
-  { id: "table-salt", name: "Table Salt", category: "food-grocery", pack: "800g", price: 90, image: img("1518110925495-5fe2fda0442c"), blurb: "Iodized salt for everyday cooking.", packs: [{ label: "800g", price: 90 }, { label: "Pack of 3", price: 250 }] },
-
-  // Oil & Ghee
-  { id: "cooking-oil", name: "Cooking Oil", category: "oil-ghee", pack: "1L", price: 560, oldPrice: 610, image: img("1474979266404-7eaacbcd87c5"), blurb: "Light, clean oil for everyday cooking.", packs: [{ label: "1L", price: 560 }, { label: "3L", price: 1620 }, { label: "5L", price: 2650 }], essential: true, popular: true },
-  { id: "desi-ghee", name: "Desi Ghee", category: "oil-ghee", pack: "1kg", price: 1850, image: img("1589985270826-4b7bb135bc9d"), blurb: "One spoon on daal or paratha, full flavour.", packs: [{ label: "500g", price: 950 }, { label: "1kg", price: 1850 }], popular: true },
-
-  // Tea & Biscuits
-  { id: "black-tea", name: "Black Tea (Chai Patti)", category: "tea-biscuits", pack: "475g", price: 1450, oldPrice: 1580, image: img("1544787219-7f47ccb76574"), blurb: "Strong chai patti — morning tea done right.", packs: [{ label: "190g", price: 620 }, { label: "475g", price: 1450 }, { label: "950g", price: 2790 }], essential: true, popular: true },
-  { id: "green-tea", name: "Green Tea", category: "tea-biscuits", pack: "100g", price: 480, image: img("1622480916113-9000ac49b79d"), blurb: "A light green tea after meals.", packs: [{ label: "100g", price: 480 }, { label: "200g", price: 900 }] },
-  { id: "tea-biscuits", name: "Tea Biscuits Family Pack", category: "tea-biscuits", pack: "6 rolls", price: 420, image: img("1499636136210-6f4ee915583e"), blurb: "Classic biscuits made for dunking in chai.", packs: [{ label: "3 rolls", price: 230 }, { label: "6 rolls", price: 420 }], essential: true, popular: true },
-  { id: "choc-chip-cookies", name: "Chocolate Chip Cookies", category: "tea-biscuits", pack: "300g", price: 350, image: img("1558961363-fa8fdf82db35"), blurb: "A favourite with kids and grown-ups alike.", packs: [{ label: "150g", price: 190 }, { label: "300g", price: 350 }] },
-
-  // Kids Snacks
-  { id: "orange-juice", name: "Orange Juice", category: "kids-snacks", pack: "1L", price: 320, image: img("1621506289937-a8e4df240d0b"), blurb: "Chilled juice for lunch boxes and home.", packs: [{ label: "200ml x 6", price: 360 }, { label: "1L", price: 320 }], popular: true },
-  { id: "potato-chips", name: "Potato Chips", category: "kids-snacks", pack: "Pack of 6", price: 300, oldPrice: 360, image: img("1566478989037-eec170784d0b"), blurb: "Crispy chips for small hunger.", packs: [{ label: "Pack of 6", price: 300 }, { label: "Pack of 12", price: 570 }], essential: true },
-  { id: "chocolate-bars", name: "Chocolate Bars", category: "kids-snacks", pack: "Pack of 5", price: 550, image: img("1621939514649-280e2ee25f60"), blurb: "A small treat, for good marks or just because.", packs: [{ label: "Pack of 5", price: 550 }, { label: "Pack of 10", price: 1050 }] },
-  { id: "instant-noodles", name: "Instant Noodles Chicken", category: "kids-snacks", pack: "Pack of 5", price: 450, image: img("1621996346565-e3dbc646d9a9"), blurb: "Quick noodles for evening hunger.", packs: [{ label: "Pack of 5", price: 450 }, { label: "Pack of 10", price: 860 }], popular: true },
-
+  { id: "sugar", name: "Sugar (Cheeni)", category: "food-grocery", pack: "500g pack", price: 80, image: img("1518110925495-5fe2fda0442c"), blurb: "Everyday sugar for chai and cooking.", packs: [{ label: "500g pack", price: 80 }], essential: true },
+  { id: "table-salt", name: "Table Salt", category: "food-grocery", pack: "800g pack", price: 70, image: img("1532336414038-cf19250c5757"), blurb: "Iodized salt for everyday cooking.", packs: [{ label: "800g pack", price: 70 }], essential: true },
+  { id: "bread", name: "Bread", category: "food-grocery", pack: "Small loaf", price: 130, image: img("1549931319-a545dcf3bc73"), blurb: "Soft slices for sandwiches and toast.", packs: [{ label: "Small loaf", price: 130 }], popular: true },
+  { id: "eggs", name: "Farm Eggs", category: "food-grocery", pack: "4 pcs", price: 120, image: img("1506976785307-8732e854ad03"), blurb: "Fresh eggs for breakfast.", packs: [{ label: "4 pcs", price: 120 }], essential: true },
+  { id: "cooking-oil-pouch", name: "Cooking Oil Pouch", category: "food-grocery", pack: "200ml pouch", price: 140, image: img("1474979266404-7eaacbcd87c5"), blurb: "Small oil pouch for daily cooking.", packs: [{ label: "200ml pouch", price: 140 }] },
+  { id: "butter", name: "Butter", category: "food-grocery", pack: "50g pack", price: 120, image: img("1589985270826-4b7bb135bc9d"), blurb: "For paratha, toast and cooking.", packs: [{ label: "50g pack", price: 120 }] },
+  { id: "tomato-ketchup", name: "Tomato Ketchup", category: "food-grocery", pack: "100g pack", price: 90, image: img("1592924357228-91a4daadcfea"), blurb: "With fries, pakoray and every kids' plate.", packs: [{ label: "100g pack", price: 90 }] },
+  { id: "instant-noodles", name: "Instant Noodles", category: "food-grocery", pack: "1 packet", price: 50, image: img("1621996346565-e3dbc646d9a9"), blurb: "Quick noodles for evening hunger.", packs: [{ label: "1 packet", price: 50 }], popular: true },
+  { id: "rice", name: "Rice", category: "food-grocery", pack: "500g pack", price: 150, image: img("1586201375761-83865001e31c"), blurb: "Clean rice for daily home cooking.", packs: [{ label: "500g pack", price: 150 }] },
+  { id: "atta", name: "Atta (Flour)", category: "food-grocery", pack: "1kg pack", price: 150, image: img("1610725664285-7c57e6eeac3f"), blurb: "Small atta pack for soft roti.", packs: [{ label: "1kg pack", price: 150 }] },
+  // Cleaning
+  { id: "dishwash-bar", name: "Dishwash Bar", category: "cleaning", pack: "1 bar", price: 60, image: img("1584305574647-0cc949a2bb9f"), blurb: "For daily bartan washing.", packs: [{ label: "1 bar", price: 60 }], essential: true },
+  { id: "dishwash-liquid", name: "Dishwash Liquid", category: "cleaning", pack: "100ml bottle", price: 110, image: img("1528740561666-dc2479dc08ab"), blurb: "Cuts grease fast, gentle on hands.", packs: [{ label: "100ml bottle", price: 110 }], popular: true },
+  { id: "washing-powder", name: "Washing Powder", category: "cleaning", pack: "200g pack", price: 120, image: img("1582735689369-4fe89db7114c"), blurb: "For everyday family laundry.", packs: [{ label: "200g pack", price: 120 }], essential: true },
+  { id: "detergent-sachets", name: "Detergent Sachets", category: "cleaning", pack: "Pack of 6", price: 60, image: img("1610557892470-55d9e80c0bce"), blurb: "Small sachets, one wash at a time.", packs: [{ label: "Pack of 6", price: 60 }] },
+  { id: "floor-cleaner", name: "Floor Cleaner", category: "cleaning", pack: "250ml bottle", price: 130, image: img("1584813470613-5b1c1cad3d69"), blurb: "For tiles and marble, fresh clean smell.", packs: [{ label: "250ml bottle", price: 130 }] },
+  { id: "bleach-liquid", name: "Bleach Liquid", category: "cleaning", pack: "250ml bottle", price: 80, image: img("1583947215259-38e31be8751f"), blurb: "For bathroom and kitchen cleaning.", packs: [{ label: "250ml bottle", price: 80 }] },
   // Household
-  { id: "bath-soap", name: "Bath Soap", category: "household", pack: "Pack of 3", price: 270, image: img("1600857544200-b2f666a9a2ec"), blurb: "Mild, nicely scented soap for daily use.", packs: [{ label: "1 bar", price: 100 }, { label: "Pack of 3", price: 270 }], essential: true },
-  { id: "shampoo", name: "Herbal Shampoo", category: "household", pack: "360ml", price: 650, oldPrice: 720, image: img("1535585209827-a15fcdbc4c2d"), blurb: "Gentle herbal shampoo for everyday hair care.", packs: [{ label: "180ml", price: 360 }, { label: "360ml", price: 650 }] },
-  { id: "toothbrush", name: "Toothbrush Soft", category: "household", pack: "Pack of 2", price: 220, image: img("1607613009820-a29f7bb81c04"), blurb: "Soft bristles for the whole family.", packs: [{ label: "Pack of 2", price: 220 }, { label: "Pack of 4", price: 410 }] },
-  { id: "hand-soap-bars", name: "Hand Soap Bars", category: "household", pack: "Pack of 2", price: 240, image: img("1584305574647-0cc949a2bb9f"), blurb: "Keep one by every wash basin.", packs: [{ label: "Pack of 2", price: 240 }] },
+  { id: "bath-soap", name: "Bath Soap", category: "household", pack: "100g bar", price: 130, image: img("1600857544200-b2f666a9a2ec"), blurb: "Mild, nicely scented soap for daily use.", packs: [{ label: "100g bar", price: 130 }], essential: true },
+  { id: "shampoo-sachets", name: "Shampoo Sachets", category: "household", pack: "Pack of 6", price: 60, image: img("1535585209827-a15fcdbc4c2d"), blurb: "Small shampoo sachets for everyday hair care.", packs: [{ label: "Pack of 6", price: 60 }], popular: true },
+  { id: "toothpaste", name: "Toothpaste", category: "household", pack: "35g tube", price: 140, image: img("1556228720-195a672e8a03"), blurb: "Small tube, fresh mint taste.", packs: [{ label: "35g tube", price: 140 }], essential: true },
+  { id: "toothbrush", name: "Toothbrush", category: "household", pack: "1 pc", price: 60, image: img("1607613009820-a29f7bb81c04"), blurb: "Soft bristles for the whole family.", packs: [{ label: "1 pc", price: 60 }] },
+  { id: "tissue-roll", name: "Tissue Roll", category: "household", pack: "1 roll", price: 60, image: img("1584556812952-905ffd0c611a"), blurb: "Soft tissue roll for home use.", packs: [{ label: "1 roll", price: 60 }] },
+  { id: "candle", name: "Candle", category: "household", pack: "1 pc", price: 80, image: img("1603006905003-be475563bc59"), blurb: "For load-shedding nights and home use.", packs: [{ label: "1 pc", price: 80 }] },
+  // Kids Snacks
+  { id: "potato-chips", name: "Potato Chips", category: "kids-snacks", pack: "1 packet", price: 50, image: img("1566478989037-eec170784d0b"), blurb: "Crispy chips for small hunger.", packs: [{ label: "1 packet", price: 50 }], essential: true, popular: true },
+  { id: "juice-pack", name: "Juice Pack", category: "kids-snacks", pack: "200ml pack", price: 60, image: img("1621506289937-a8e4df240d0b"), blurb: "Chilled juice for lunch boxes.", packs: [{ label: "200ml pack", price: 60 }], popular: true },
+  { id: "candy-toffee", name: "Candy & Toffee", category: "kids-snacks", pack: "1 packet", price: 50, image: img("1582058091505-f87a2e55a40f"), blurb: "Sweet candies for a small treat.", packs: [{ label: "1 packet", price: 50 }] },
+  { id: "chocolate-bar", name: "Chocolate Bar", category: "kids-snacks", pack: "1 bar", price: 80, image: img("1599599810769-bcde5a160d32"), blurb: "A small chocolate treat.", packs: [{ label: "1 bar", price: 80 }] },
+  { id: "cupcake", name: "Cup Cake", category: "kids-snacks", pack: "1 pc", price: 50, image: img("1599785209796-786432b228bc"), blurb: "Soft cup cake for kids.", packs: [{ label: "1 pc", price: 50 }] },
+  { id: "lollipop", name: "Lollipop", category: "kids-snacks", pack: "1 pc", price: 30, image: img("1567653418876-5bb0e566e1c2"), blurb: "Sweet lollipops, kids' favourite.", packs: [{ label: "1 pc", price: 30 }] },
+  { id: "popcorn", name: "Popcorn", category: "kids-snacks", pack: "1 packet", price: 50, image: img("1585647347483-22b66260dfff"), blurb: "Light popcorn for movie time at home.", packs: [{ label: "1 packet", price: 50 }] },
 ];
 
 export const formatRs = (n: number) => `Rs. ${n.toLocaleString("en-PK")}`;

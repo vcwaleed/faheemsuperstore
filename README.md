@@ -1,10 +1,12 @@
 # Faheem Super Store
 
-PWA website for a neighbourhood utility store — biscuits and nimko, tea
-and drinks (cola), food and grocery, cleaning items, household basics and
-kids' snacks. Small-store prices: every item is between Rs. 30 and
-Rs. 150, and every biscuit packet is Rs. 50. Frontend only with mock data
-for now; backend later.
+PWA website for a neighbourhood utility store — branded biscuits
+(Candy, Tuc, Rio, Prince, Gala, Sooper) and nimko, Lay's, tea and drinks
+(cola, Olper's, MilkPak, Tarang), food and grocery with masala, cleaning
+(Surf Excel, Bonus, Brite), household basics, kids' snacks and school
+stationery. Small-store prices: every item is between Rs. 30 and
+Rs. 150, every biscuit packet is Rs. 50, surf packets are Rs. 50 and an
+egg is Rs. 30. Frontend only for now; backend later.
 
 Stack: Next.js + TypeScript + Tailwind CSS + Zustand (cart, persisted).
 
@@ -12,6 +14,22 @@ Stack: Next.js + TypeScript + Tailwind CSS + Zustand (cart, persisted).
 npm install
 npm run dev
 ```
+
+## Editing products and prices
+
+All products, categories and prices live in one easy file:
+`src/data/products.json`. To change a price:
+
+1. Open `src/data/products.json` and find the product by its `"name"`.
+2. Change its `"price"` number — and the matching price inside `"packs"`
+   if the product has pack sizes.
+3. Update `"pricesUpdated"` at the top to today's date (this date is
+   shown on the site with the price disclaimer).
+4. Save, commit/push, and redeploy — the new price is live.
+
+To add a product, copy an existing product block, give it a new unique
+`"id"`, name, category slug, pack, price and image URL. Keep every price
+between Rs. 30 and Rs. 150.
 
 ## WhatsApp orders
 
@@ -82,4 +100,4 @@ To get indexed and rank on Google:
 
 Developed & Designed by Talha Waleed
 
-Version: v0.4.0
+Version: v0.5.0

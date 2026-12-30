@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import CategoryCapsules from "@/components/CategoryCapsules";
 import ProductCard from "@/components/ProductCard";
-import { categoryName, products } from "@/data/products";
+import { categoryName, priceDisclaimer, products } from "@/data/products";
 
 // Interactive shop grid. The server page (page.tsx) reads ?category= / ?q=
 // for SEO metadata and passes them in as the starting state.
@@ -37,6 +37,7 @@ export default function ShopClient({
       <p className="mt-1 text-[13px] text-[#78716c]">
         {filtered.length} item{filtered.length === 1 ? "" : "s"} · prices include tax
       </p>
+      <p className="mt-1 text-[12px] text-[#a8a29e]">{priceDisclaimer}</p>
 
       <div className="mt-4">
         <CategoryCapsules active={category || undefined} />

@@ -1,0 +1,1139 @@
+{
+  "pricesUpdated": "30 December 2026",
+  "categories": [
+    {
+      "slug": "biscuits-nimko",
+      "name": "Biscuits & Nimko",
+      "image": "https://images.unsplash.com/photo-1590080874088-eec64895b423?q=80&w=800&auto=format&fit=crop",
+      "note": "Every biscuit packet Rs. 50"
+    },
+    {
+      "slug": "tea-drinks",
+      "name": "Tea & Drinks",
+      "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=800&auto=format&fit=crop",
+      "note": "Chai patti, cola & cold drinks"
+    },
+    {
+      "slug": "food-grocery",
+      "name": "Food & Grocery",
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=800&auto=format&fit=crop",
+      "note": "Daily food, small packs"
+    },
+    {
+      "slug": "cleaning",
+      "name": "Cleaning",
+      "image": "https://images.unsplash.com/photo-1563453392212-326f5e854473?q=80&w=800&auto=format&fit=crop",
+      "note": "Dishwash, detergent & floor care"
+    },
+    {
+      "slug": "household",
+      "name": "Household",
+      "image": "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?q=80&w=800&auto=format&fit=crop",
+      "note": "Soap, shampoo & home basics"
+    },
+    {
+      "slug": "kids-snacks",
+      "name": "Kids Snacks",
+      "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?q=80&w=800&auto=format&fit=crop",
+      "note": "Lay's, juice & small treats"
+    },
+    {
+      "slug": "school-stationery",
+      "name": "School Stationery",
+      "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=800&auto=format&fit=crop",
+      "note": "Copies, pencils, pens & more"
+    }
+  ],
+  "products": [
+    {
+      "id": "candy-biscuits",
+      "name": "Candy Biscuits",
+      "category": "biscuits-nimko",
+      "pack": "1 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Sweet Candy biscuits for chai time.",
+      "packs": [
+        {
+          "label": "1 packet",
+          "price": 50
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "tuc-biscuits",
+      "name": "Tuc Biscuits",
+      "category": "biscuits-nimko",
+      "pack": "1 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1590080874088-eec64895b423?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Salty, crispy Tuc biscuits — chai ka best dost.",
+      "packs": [
+        {
+          "label": "1 packet",
+          "price": 50
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "rio-biscuits",
+      "name": "Rio Biscuits",
+      "category": "biscuits-nimko",
+      "pack": "1 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Rio cream biscuits, kids' favourite.",
+      "packs": [
+        {
+          "label": "1 packet",
+          "price": 50
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "prince-biscuits",
+      "name": "Prince Biscuits",
+      "category": "biscuits-nimko",
+      "pack": "1 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1612203985729-70726954388c?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Prince chocolate sandwich biscuits.",
+      "packs": [
+        {
+          "label": "1 packet",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "gala-biscuits",
+      "name": "Gala Biscuits",
+      "category": "biscuits-nimko",
+      "pack": "1 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Gala biscuits, perfect with a cup of chai.",
+      "packs": [
+        {
+          "label": "1 packet",
+          "price": 50
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "sooper-biscuits",
+      "name": "Sooper Biscuits",
+      "category": "biscuits-nimko",
+      "pack": "1 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1571115177098-24ec42ed204d?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Sooper egg & milk biscuits for the whole family.",
+      "packs": [
+        {
+          "label": "1 packet",
+          "price": 50
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "mix-nimko",
+      "name": "Mix Nimko",
+      "category": "biscuits-nimko",
+      "pack": "50g packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1567892737950-30c4db37cd89?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Crunchy mix nimko for tea time.",
+      "packs": [
+        {
+          "label": "50g packet",
+          "price": 50
+        },
+        {
+          "label": "100g packet",
+          "price": 100
+        }
+      ],
+      "essential": true,
+      "popular": true
+    },
+    {
+      "id": "spicy-nimko",
+      "name": "Spicy Nimko",
+      "category": "biscuits-nimko",
+      "pack": "100g packet",
+      "price": 100,
+      "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Spicy, crunchy nimko — bigger packet for sharing.",
+      "packs": [
+        {
+          "label": "100g packet",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "id": "dal-moong-nimko",
+      "name": "Dal Moong Nimko",
+      "category": "biscuits-nimko",
+      "pack": "45g packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Chatpata dal moong, small packet, full taste.",
+      "packs": [
+        {
+          "label": "45g packet",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "rusk",
+      "name": "Rusk",
+      "category": "biscuits-nimko",
+      "pack": "1 packet",
+      "price": 100,
+      "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Crispy rusk for chai — subah ka nashta.",
+      "packs": [
+        {
+          "label": "1 packet",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "id": "black-tea",
+      "name": "Black Tea (Chai Patti)",
+      "category": "tea-drinks",
+      "pack": "95g pack",
+      "price": 140,
+      "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Strong chai patti — morning tea done right.",
+      "packs": [
+        {
+          "label": "95g pack",
+          "price": 140
+        }
+      ],
+      "essential": true,
+      "popular": true
+    },
+    {
+      "id": "green-tea",
+      "name": "Green Tea",
+      "category": "tea-drinks",
+      "pack": "50g pack",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1622480916113-9000ac49b79d?q=80&w=800&auto=format&fit=crop",
+      "blurb": "A light green tea after meals.",
+      "packs": [
+        {
+          "label": "50g pack",
+          "price": 120
+        }
+      ]
+    },
+    {
+      "id": "cola-drink",
+      "name": "Cola Drink",
+      "category": "tea-drinks",
+      "pack": "345ml bottle",
+      "price": 70,
+      "image": "https://images.unsplash.com/photo-1581636625402-29b2a704ef13?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Chilled cola, single bottle.",
+      "packs": [
+        {
+          "label": "345ml bottle",
+          "price": 70
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "orange-drink",
+      "name": "Orange Drink",
+      "category": "tea-drinks",
+      "pack": "345ml bottle",
+      "price": 70,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Sweet orange fizzy drink, chilled.",
+      "packs": [
+        {
+          "label": "345ml bottle",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "lemon-soda",
+      "name": "Lemon Soda",
+      "category": "tea-drinks",
+      "pack": "345ml bottle",
+      "price": 70,
+      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Fresh lemon soda for hot days.",
+      "packs": [
+        {
+          "label": "345ml bottle",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "mineral-water",
+      "name": "Mineral Water",
+      "category": "tea-drinks",
+      "pack": "500ml bottle",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1616118132534-381148898bb4?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Clean drinking water, small bottle.",
+      "packs": [
+        {
+          "label": "500ml bottle",
+          "price": 50
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "olpers-milk",
+      "name": "Olper's Milk",
+      "category": "tea-drinks",
+      "pack": "250ml pack",
+      "price": 100,
+      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Olper's full cream milk for chai and kids.",
+      "packs": [
+        {
+          "label": "250ml pack",
+          "price": 100
+        }
+      ],
+      "essential": true,
+      "popular": true
+    },
+    {
+      "id": "milkpak",
+      "name": "Nestlé MilkPak",
+      "category": "tea-drinks",
+      "pack": "250ml pack",
+      "price": 95,
+      "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?q=80&w=800&auto=format&fit=crop",
+      "blurb": "MilkPak full cream milk, small pack.",
+      "packs": [
+        {
+          "label": "250ml pack",
+          "price": 95
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "tarang",
+      "name": "Tarang Tea Whitener",
+      "category": "tea-drinks",
+      "pack": "170ml pack",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Tarang for a rich, creamy cup of chai.",
+      "packs": [
+        {
+          "label": "170ml pack",
+          "price": 50
+        },
+        {
+          "label": "220ml pack",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar (Cheeni)",
+      "category": "food-grocery",
+      "pack": "500g pack",
+      "price": 80,
+      "image": "https://images.unsplash.com/photo-1518110925495-5fe2fda0442c?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Everyday sugar for chai and cooking.",
+      "packs": [
+        {
+          "label": "500g pack",
+          "price": 80
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "table-salt",
+      "name": "Table Salt",
+      "category": "food-grocery",
+      "pack": "800g pack",
+      "price": 70,
+      "image": "https://images.unsplash.com/photo-1532336414038-cf19250c5757?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Iodized salt for everyday cooking.",
+      "packs": [
+        {
+          "label": "800g pack",
+          "price": 70
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "category": "food-grocery",
+      "pack": "Small loaf",
+      "price": 130,
+      "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Soft slices for sandwiches and toast.",
+      "packs": [
+        {
+          "label": "Small loaf",
+          "price": 130
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "eggs",
+      "name": "Egg (Anda)",
+      "category": "food-grocery",
+      "pack": "1 pc",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Fresh egg — Rs. 30 each.",
+      "packs": [
+        {
+          "label": "1 pc",
+          "price": 30
+        },
+        {
+          "label": "4 pcs",
+          "price": 120
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "cooking-oil-pouch",
+      "name": "Cooking Oil Pouch",
+      "category": "food-grocery",
+      "pack": "200ml pouch",
+      "price": 140,
+      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Small oil pouch for daily cooking.",
+      "packs": [
+        {
+          "label": "200ml pouch",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "category": "food-grocery",
+      "pack": "50g pack",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?q=80&w=800&auto=format&fit=crop",
+      "blurb": "For paratha, toast and cooking.",
+      "packs": [
+        {
+          "label": "50g pack",
+          "price": 120
+        }
+      ]
+    },
+    {
+      "id": "tomato-ketchup",
+      "name": "Tomato Ketchup",
+      "category": "food-grocery",
+      "pack": "100g pack",
+      "price": 90,
+      "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?q=80&w=800&auto=format&fit=crop",
+      "blurb": "With fries, pakoray and every kids' plate.",
+      "packs": [
+        {
+          "label": "100g pack",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "id": "knorr-noodles",
+      "name": "Knorr Noodles",
+      "category": "food-grocery",
+      "pack": "50g packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Knorr noodles — quick and tasty, kids love it.",
+      "packs": [
+        {
+          "label": "50g packet",
+          "price": 50
+        },
+        {
+          "label": "110g packet",
+          "price": 100
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "rice",
+      "name": "Rice",
+      "category": "food-grocery",
+      "pack": "500g pack",
+      "price": 150,
+      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Clean rice for daily home cooking.",
+      "packs": [
+        {
+          "label": "500g pack",
+          "price": 150
+        }
+      ]
+    },
+    {
+      "id": "atta",
+      "name": "Atta (Flour)",
+      "category": "food-grocery",
+      "pack": "1kg pack",
+      "price": 150,
+      "image": "https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Small atta pack for soft roti.",
+      "packs": [
+        {
+          "label": "1kg pack",
+          "price": 150
+        }
+      ]
+    },
+    {
+      "id": "garam-masala",
+      "name": "Garam Masala",
+      "category": "food-grocery",
+      "pack": "50g pack",
+      "price": 150,
+      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Garam masala powder for salan and pulao.",
+      "packs": [
+        {
+          "label": "50g pack",
+          "price": 150
+        }
+      ]
+    },
+    {
+      "id": "chaat-masala",
+      "name": "Chaat Masala",
+      "category": "food-grocery",
+      "pack": "50g pack",
+      "price": 100,
+      "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Chatpata chaat masala for fruit chaat and pakoray.",
+      "packs": [
+        {
+          "label": "50g pack",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "id": "biryani-masala",
+      "name": "Biryani Masala",
+      "category": "food-grocery",
+      "pack": "50g pack",
+      "price": 150,
+      "image": "https://images.unsplash.com/photo-1533560904424-a0c61dc306fc?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Biryani masala — ghar ki biryani, bazaar wala taste.",
+      "packs": [
+        {
+          "label": "50g pack",
+          "price": 150
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "red-chilli-powder",
+      "name": "Red Chilli Powder",
+      "category": "food-grocery",
+      "pack": "50g pack",
+      "price": 100,
+      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Lal mirch powder, small pack for daily cooking.",
+      "packs": [
+        {
+          "label": "50g pack",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "id": "dishwash-bar",
+      "name": "Dishwash Bar",
+      "category": "cleaning",
+      "pack": "1 bar",
+      "price": 60,
+      "image": "https://images.unsplash.com/photo-1584305574647-0cc949a2bb9f?q=80&w=800&auto=format&fit=crop",
+      "blurb": "For daily bartan washing.",
+      "packs": [
+        {
+          "label": "1 bar",
+          "price": 60
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "dishwash-liquid",
+      "name": "Dishwash Liquid",
+      "category": "cleaning",
+      "pack": "100ml bottle",
+      "price": 110,
+      "image": "https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Cuts grease fast, gentle on hands.",
+      "packs": [
+        {
+          "label": "100ml bottle",
+          "price": 110
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "surf-excel",
+      "name": "Surf Excel",
+      "category": "cleaning",
+      "pack": "Rs. 50 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1582735689369-4fe89db7114c?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Surf Excel washing powder, small packet.",
+      "packs": [
+        {
+          "label": "Rs. 50 packet",
+          "price": 50
+        }
+      ],
+      "essential": true,
+      "popular": true
+    },
+    {
+      "id": "bonus-detergent",
+      "name": "Bonus Detergent",
+      "category": "cleaning",
+      "pack": "Rs. 50 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Bonus washing powder, small packet.",
+      "packs": [
+        {
+          "label": "Rs. 50 packet",
+          "price": 50
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "brite-detergent",
+      "name": "Brite Detergent",
+      "category": "cleaning",
+      "pack": "Rs. 50 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Brite washing powder, small packet.",
+      "packs": [
+        {
+          "label": "Rs. 50 packet",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "washing-powder",
+      "name": "Washing Powder",
+      "category": "cleaning",
+      "pack": "200g pack",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1582735689369-4fe89db7114c?q=80&w=800&auto=format&fit=crop",
+      "blurb": "For everyday family laundry.",
+      "packs": [
+        {
+          "label": "200g pack",
+          "price": 120
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "detergent-sachets",
+      "name": "Detergent Sachets",
+      "category": "cleaning",
+      "pack": "Pack of 6",
+      "price": 60,
+      "image": "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Small sachets, one wash at a time.",
+      "packs": [
+        {
+          "label": "Pack of 6",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": "floor-cleaner",
+      "name": "Floor Cleaner",
+      "category": "cleaning",
+      "pack": "250ml bottle",
+      "price": 130,
+      "image": "https://images.unsplash.com/photo-1584813470613-5b1c1cad3d69?q=80&w=800&auto=format&fit=crop",
+      "blurb": "For tiles and marble, fresh clean smell.",
+      "packs": [
+        {
+          "label": "250ml bottle",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "bleach-liquid",
+      "name": "Bleach Liquid",
+      "category": "cleaning",
+      "pack": "250ml bottle",
+      "price": 80,
+      "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?q=80&w=800&auto=format&fit=crop",
+      "blurb": "For bathroom and kitchen cleaning.",
+      "packs": [
+        {
+          "label": "250ml bottle",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": "bath-soap",
+      "name": "Bath Soap",
+      "category": "household",
+      "pack": "100g bar",
+      "price": 130,
+      "image": "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Mild, nicely scented soap for daily use.",
+      "packs": [
+        {
+          "label": "100g bar",
+          "price": 130
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "lifebuoy-shampoo",
+      "name": "Lifebuoy Shampoo Sachets",
+      "category": "household",
+      "pack": "Pack of 6",
+      "price": 60,
+      "image": "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Lifebuoy shampoo sachets for everyday hair care.",
+      "packs": [
+        {
+          "label": "Pack of 6",
+          "price": 60
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "dove-shampoo",
+      "name": "Dove Shampoo Sachets",
+      "category": "household",
+      "pack": "Pack of 6",
+      "price": 60,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Dove shampoo sachets — soft, smooth hair.",
+      "packs": [
+        {
+          "label": "Pack of 6",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": "colgate-toothpaste",
+      "name": "Colgate Toothpaste",
+      "category": "household",
+      "pack": "35g tube",
+      "price": 140,
+      "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Colgate toothpaste, small tube, fresh mint taste.",
+      "packs": [
+        {
+          "label": "35g tube",
+          "price": 140
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "toothbrush",
+      "name": "Toothbrush",
+      "category": "household",
+      "pack": "1 pc",
+      "price": 60,
+      "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Soft bristles for the whole family.",
+      "packs": [
+        {
+          "label": "1 pc",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": "tissue-roll",
+      "name": "Tissue Roll",
+      "category": "household",
+      "pack": "1 roll",
+      "price": 60,
+      "image": "https://images.unsplash.com/photo-1584556812952-905ffd0c611a?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Soft tissue roll for home use.",
+      "packs": [
+        {
+          "label": "1 roll",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": "candle",
+      "name": "Candle",
+      "category": "household",
+      "pack": "1 pc",
+      "price": 80,
+      "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?q=80&w=800&auto=format&fit=crop",
+      "blurb": "For load-shedding nights and home use.",
+      "packs": [
+        {
+          "label": "1 pc",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": "match-box",
+      "name": "Match Box (Maachis)",
+      "category": "household",
+      "pack": "1 box",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Match box for kitchen and home use.",
+      "packs": [
+        {
+          "label": "1 box",
+          "price": 30
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "lays-masala",
+      "name": "Lay's Masala",
+      "category": "kids-snacks",
+      "pack": "Small packet",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Lay's Masala — sab ka favourite flavour.",
+      "packs": [
+        {
+          "label": "Small packet",
+          "price": 30
+        },
+        {
+          "label": "Regular packet",
+          "price": 50
+        },
+        {
+          "label": "Jumbo packet",
+          "price": 150
+        }
+      ],
+      "popular": true,
+      "essential": true
+    },
+    {
+      "id": "lays-salted",
+      "name": "Lay's Salted (Classic)",
+      "category": "kids-snacks",
+      "pack": "Small packet",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Lay's Classic salted potato chips.",
+      "packs": [
+        {
+          "label": "Small packet",
+          "price": 30
+        },
+        {
+          "label": "Regular packet",
+          "price": 50
+        },
+        {
+          "label": "Jumbo packet",
+          "price": 150
+        }
+      ],
+      "popular": false,
+      "essential": false
+    },
+    {
+      "id": "lays-yogurt-herb",
+      "name": "Lay's Yogurt & Herb",
+      "category": "kids-snacks",
+      "pack": "Small packet",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1567892737950-30c4db37cd89?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Lay's Yogurt & Herb, tangy and fresh.",
+      "packs": [
+        {
+          "label": "Small packet",
+          "price": 30
+        },
+        {
+          "label": "Regular packet",
+          "price": 50
+        },
+        {
+          "label": "Jumbo packet",
+          "price": 150
+        }
+      ],
+      "popular": false,
+      "essential": false
+    },
+    {
+      "id": "lays-french-cheese",
+      "name": "Lay's French Cheese",
+      "category": "kids-snacks",
+      "pack": "Small packet",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Lay's French Cheese, cheesy and crispy.",
+      "packs": [
+        {
+          "label": "Small packet",
+          "price": 30
+        },
+        {
+          "label": "Regular packet",
+          "price": 50
+        },
+        {
+          "label": "Jumbo packet",
+          "price": 150
+        }
+      ],
+      "popular": false,
+      "essential": false
+    },
+    {
+      "id": "lays-paprika",
+      "name": "Lay's Paprika",
+      "category": "kids-snacks",
+      "pack": "Small packet",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Lay's Paprika with a smoky kick.",
+      "packs": [
+        {
+          "label": "Small packet",
+          "price": 30
+        },
+        {
+          "label": "Regular packet",
+          "price": 50
+        },
+        {
+          "label": "Jumbo packet",
+          "price": 150
+        }
+      ],
+      "popular": false,
+      "essential": false
+    },
+    {
+      "id": "juice-pack",
+      "name": "Juice Pack",
+      "category": "kids-snacks",
+      "pack": "200ml pack",
+      "price": 60,
+      "image": "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Chilled juice for lunch boxes.",
+      "packs": [
+        {
+          "label": "200ml pack",
+          "price": 60
+        }
+      ],
+      "popular": true
+    },
+    {
+      "id": "candy-toffee",
+      "name": "Candy & Toffee",
+      "category": "kids-snacks",
+      "pack": "1 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Sweet candies for a small treat.",
+      "packs": [
+        {
+          "label": "1 packet",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "chocolate-bar",
+      "name": "Chocolate Bar",
+      "category": "kids-snacks",
+      "pack": "1 bar",
+      "price": 80,
+      "image": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?q=80&w=800&auto=format&fit=crop",
+      "blurb": "A small chocolate treat.",
+      "packs": [
+        {
+          "label": "1 bar",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": "cupcake",
+      "name": "Cup Cake",
+      "category": "kids-snacks",
+      "pack": "1 pc",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1599785209796-786432b228bc?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Soft cup cake for kids.",
+      "packs": [
+        {
+          "label": "1 pc",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "lollipop",
+      "name": "Lollipop",
+      "category": "kids-snacks",
+      "pack": "1 pc",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1567653418876-5bb0e566e1c2?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Sweet lollipops, kids' favourite.",
+      "packs": [
+        {
+          "label": "1 pc",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "id": "popcorn",
+      "name": "Popcorn",
+      "category": "kids-snacks",
+      "pack": "1 packet",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1585647347483-22b66260dfff?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Light popcorn for movie time at home.",
+      "packs": [
+        {
+          "label": "1 packet",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "school-copy",
+      "name": "School Copy (Notebook)",
+      "category": "school-stationery",
+      "pack": "1 copy",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=800&auto=format&fit=crop",
+      "blurb": "School copy / notebook for daily homework.",
+      "packs": [
+        {
+          "label": "1 copy",
+          "price": 120
+        }
+      ],
+      "essential": true,
+      "popular": true
+    },
+    {
+      "id": "pencil",
+      "name": "Pencil",
+      "category": "school-stationery",
+      "pack": "1 pc",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?q=80&w=800&auto=format&fit=crop",
+      "blurb": "HB pencil for school work.",
+      "packs": [
+        {
+          "label": "1 pc",
+          "price": 30
+        }
+      ],
+      "essential": true
+    },
+    {
+      "id": "pen",
+      "name": "Ball Pen",
+      "category": "school-stationery",
+      "pack": "1 pc",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1585336261022-680e295ce3fe?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Smooth ball pen for school and home.",
+      "packs": [
+        {
+          "label": "1 pc",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "eraser-sharpener",
+      "name": "Eraser + Sharpener",
+      "category": "school-stationery",
+      "pack": "1 set",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=80&w=800&auto=format&fit=crop",
+      "blurb": "Eraser and sharpener set for the pencil box.",
+      "packs": [
+        {
+          "label": "1 set",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "colour-pencils",
+      "name": "Colour Pencils",
+      "category": "school-stationery",
+      "pack": "12 colours",
+      "price": 150,
+      "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop",
+      "blurb": "12 colour pencils for drawing and art work.",
+      "packs": [
+        {
+          "label": "12 colours",
+          "price": 150
+        }
+      ]
+    }
+  ]
+}

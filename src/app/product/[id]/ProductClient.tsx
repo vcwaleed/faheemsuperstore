@@ -5,7 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Minus, Plus, ShoppingBasket } from "lucide-react";
 import ProductCard from "@/components/ProductCard";
-import { categoryName, formatRs, products } from "@/data/products";
+import { categoryName, formatRs, priceDisclaimer, products } from "@/data/products";
 import { useCart } from "@/store/cart";
 
 // Interactive product view. The server page (page.tsx) owns the SEO
@@ -127,6 +127,7 @@ export default function ProductClient({ id }: { id: string }) {
           <p className="mt-4 text-[13px] text-[#78716c]">
             Cash on Delivery · Free delivery under 1 km, Rs. 10 at 1 km or more. Terms and conditions apply.
           </p>
+          <p className="mt-2 text-[12px] text-[#a8a29e]">{priceDisclaimer}</p>
         </div>
       </div>
 

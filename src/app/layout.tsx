@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FloatingCart from "@/components/FloatingCart";
 import JsonLd from "@/components/JsonLd";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
 import {
@@ -88,6 +89,7 @@ export default function RootLayout({
         <Header />
         <main className="mx-auto w-full max-w-6xl px-4">{children}</main>
         <Footer />
+        <FloatingCart />
       </body>
     </html>
   );

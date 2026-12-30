@@ -98,6 +98,7 @@ export function buildWhatsAppMessage(order: OrderDetails): string {
     `Delivery: ${order.delivery === 0 ? "Free" : formatRs(order.delivery)}`,
     `Total to pay: ${formatRs(order.total)}`,
     `Payment: Cash on Delivery`,
+    `Final price to be confirmed by store on WhatsApp.`,
     `Terms and conditions apply.`,
   ];
   return lines.join("\n");

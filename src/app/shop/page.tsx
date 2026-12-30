@@ -47,7 +47,7 @@ export async function generateMetadata({
   return pageMetadata({
     title: "Shop All Items — Biscuits, Nimko, Tea, Cola & Grocery",
     description:
-      "Shop all 44 items at Faheem Super Store, Rs. 30 to Rs. 150: biscuit packets Rs. 50, nimko, chai patti, cola, grocery, cleaning and household basics. Free delivery under 1 km, Cash on Delivery, order on WhatsApp.",
+      `Shop all ${products.length} items at Faheem Super Store, Rs. 30 to Rs. 150: biscuit packets Rs. 50, Lay's, nimko, chai patti, cola, grocery, cleaning, household basics and school stationery. Free delivery under 1 km, Cash on Delivery, order on WhatsApp.`,
     path: "/shop",
     keywords: [
       "online kiryana store",

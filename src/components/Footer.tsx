@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categories } from "@/data/products";
+import { categories, priceDisclaimer } from "@/data/products";
 
 export default function Footer() {
   return (
@@ -36,12 +36,13 @@ export default function Footer() {
             <li>
               <Link href="/cart" className="text-[#e7e5e4] hover:text-white">Your cart</Link>
             </li>
+            <li className="text-[12px] leading-relaxed">{priceDisclaimer}</li>
           </ul>
         </div>
       </div>
       <div className="border-t border-[#1c5233]">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-1 px-4 py-4 text-[12px] text-[#a7b8a0]">
-          <p>Faheem Super Store · v0.4.0</p>
+          <p>Faheem Super Store · v0.5.0</p>
           <p className="font-semibold text-[#cbd5c0]">
             Developed &amp; Designed by Talha Waleed
           </p>

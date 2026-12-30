@@ -92,7 +92,7 @@ export default function HomePage() {
       {/* Categories */}
       <section className="mt-9">
         <h2 className="mb-3 font-serif text-[21px] font-bold text-[#292524]">Shop by Category</h2>
-        <div className="grid grid-cols-3 gap-3 md:grid-cols-6">
+        <div className="grid grid-cols-3 gap-3 md:grid-cols-7">
           {categories.map((c) => (
             <Link
               key={c.slug}

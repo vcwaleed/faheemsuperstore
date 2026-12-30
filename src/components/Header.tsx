@@ -50,14 +50,15 @@ export default function Header() {
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Search atta, tea, dishwash…"
+            placeholder="Search biscuits, nimko, cola…"
             className="w-full bg-transparent text-[14px] text-[#292524] outline-none placeholder:text-[#a8a29e]"
           />
         </form>
 
         <nav className="ml-auto hidden items-center gap-5 text-[14px] font-semibold text-[#44403c] lg:flex">
           <Link href="/shop" className="hover:text-[#14532d]">Shop</Link>
-          <Link href="/shop?category=cleaning" className="hover:text-[#14532d]">Cleaning</Link>
+          <Link href="/shop?category=biscuits-nimko" className="hover:text-[#14532d]">Biscuits &amp; Nimko</Link>
+          <Link href="/shop?category=tea-drinks" className="hover:text-[#14532d]">Tea &amp; Drinks</Link>
           <Link href="/shop?category=food-grocery" className="hover:text-[#14532d]">Grocery</Link>
         </nav>
 
@@ -89,7 +90,7 @@ export default function Header() {
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Search atta, tea, dishwash…"
+            placeholder="Search biscuits, nimko, cola…"
             className="w-full bg-transparent text-[14px] text-[#292524] outline-none placeholder:text-[#a8a29e]"
           />
         </form>

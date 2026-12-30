@@ -2,13 +2,17 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Banknote, CheckCircle2, MessageCircle, Truck } from "lucide-react";
+import { Banknote, CheckCircle2, LocateFixed, MessageCircle, Truck } from "lucide-react";
 import { formatRs } from "@/data/products";
 import { cartSubtotal, useCart } from "@/store/cart";
 import {
   deliveryChargeFor,
   deliveryLabelFor,
+  distanceBandForKm,
+  formatDistanceKm,
+  haversineKm,
   makeOrderNumber,
+  storeCoordinates,
   whatsappOrderUrl,
   type DeliveryDistance,
   type OrderDetails,
@@ -27,6 +31,10 @@ export default function CheckoutPage() {
   const [phone, setPhone] = useState("");
   const [address, setAddress] = useState("");
   const [distance, setDistance] = useState<DeliveryDistance>("under-1km");
+  const [detectedKm, setDetectedKm] = useState<number | null>(null);
+  const [locating, setLocating] = useState(false);
+  const [locationNote, setLocationNote] = useState<string | null>(null);
+  const store = storeCoordinates();
   const subtotal = cartSubtotal(items);
   const delivery = deliveryChargeFor(distance);
 
@@ -42,7 +50,10 @@ export default function CheckoutPage() {
             Please keep <strong>{formatRs(details.total)}</strong> ready — cash on delivery.
           </p>
           <p className="mt-2 text-[13px] text-[#78716c]">
-            {deliveryLabelFor(details.distance)}. Terms and conditions apply.
+            {details.distanceKm !== undefined
+              ? `${formatDistanceKm(details.distanceKm)} from the store — ${deliveryLabelFor(details.distance)}. `
+              : `${deliveryLabelFor(details.distance)}. `}
+            Terms and conditions apply.
           </p>
           {whatsappUrl ? (
             <>
@@ -115,6 +126,7 @@ export default function CheckoutPage() {
       phone: phone.trim(),
       address: address.trim(),
       distance,
+      distanceKm: detectedKm ?? undefined,
       items: items.map((i) => ({ ...i })),
       subtotal,
       delivery,
@@ -124,6 +136,46 @@ export default function CheckoutPage() {
     setPlaced({ details, whatsappUrl: url });
     clear();
     if (url) window.open(url, "_blank", "noopener,noreferrer");
+  }
+
+  function useMyLocation() {
+    if (!store) {
+      setLocationNote(
+        "Store location is not set up yet, so distance cannot be measured. Please choose your distance below."
+      );
+      return;
+    }
+    if (!("geolocation" in navigator)) {
+      setLocationNote(
+        "Location is not available on this device. Please choose your distance below."
+      );
+      return;
+    }
+    setLocating(true);
+    setLocationNote(null);
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        const km = haversineKm(store, {
+          lat: pos.coords.latitude,
+          lng: pos.coords.longitude,
+        });
+        setDetectedKm(km);
+        setDistance(distanceBandForKm(km));
+        setLocating(false);
+        setLocationNote(
+          `You are ${formatDistanceKm(km)} from the store — ${
+            km < 1 ? "free delivery applied." : "Rs. 10 delivery applied."
+          } You can still change it below.`
+        );
+      },
+      () => {
+        setLocating(false);
+        setLocationNote(
+          "Location permission was not given, so we could not measure the distance. Please choose your distance below."
+        );
+      },
+      { enableHighAccuracy: true, timeout: 10000 }
+    );
   }
 
   const distanceOptions: { value: DeliveryDistance; title: string; note: string }[] = [
@@ -191,6 +243,31 @@ export default function CheckoutPage() {
               <Truck size={15} className="text-[#14532d]" />
               How far is your home from the store?
             </legend>
+            <button
+              type="button"
+              onClick={useMyLocation}
+              disabled={locating}
+              className="mb-3 flex w-full items-center justify-center gap-2 rounded-full border border-[#14532d] bg-white text-[14px] font-bold text-[#14532d] disabled:opacity-60"
+              style={{ height: 44 }}
+            >
+              <LocateFixed size={17} />
+              {locating ? "Finding your location…" : "Use my location"}
+            </button>
+            {locationNote ? (
+              <p className="mb-3 rounded-xl bg-[#f0f7ee] px-3.5 py-2.5 text-[13px] font-semibold text-[#14532d]">
+                {locationNote}
+              </p>
+            ) : !store ? (
+              <p className="mb-3 text-[12px] text-[#78716c]">
+                Store location is not set up yet — please choose your distance
+                below.
+              </p>
+            ) : (
+              <p className="mb-3 text-[12px] text-[#78716c]">
+                Tap “Use my location” and we will measure the distance from
+                the store and apply the delivery charge automatically.
+              </p>
+            )}
             <div className="grid grid-cols-2 gap-3">
               {distanceOptions.map((option) => {
                 const selected = distance === option.value;
@@ -210,7 +287,15 @@ export default function CheckoutPage() {
                         name="distance"
                         value={option.value}
                         checked={selected}
-                        onChange={() => setDistance(option.value)}
+                        onChange={() => {
+                          setDistance(option.value);
+                          if (detectedKm !== null) {
+                            setDetectedKm(null);
+                            setLocationNote(
+                              "Distance changed by you — your choice below will be used."
+                            );
+                          }
+                        }}
                         className="mt-0.5 shrink-0 accent-[#14532d]"
                       />
                       <span>

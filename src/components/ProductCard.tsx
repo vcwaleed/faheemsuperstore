@@ -21,7 +21,7 @@ export default function ProductCard({ product }: { product: Product }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={product.image}
-          alt={product.name}
+          alt={`${product.name} (${product.pack})`}
           width={600}
           height={450}
           loading="lazy"
@@ -45,7 +45,7 @@ export default function ProductCard({ product }: { product: Product }) {
                 {formatRs(product.oldPrice)}
               </p>
             )}
-            <p className="text-[15px] font-bold leading-tight text-[#14532d]">
+            <p className="whitespace-nowrap text-[15px] font-bold leading-tight text-[#14532d]">
               {formatRs(product.price)}
             </p>
           </div>
